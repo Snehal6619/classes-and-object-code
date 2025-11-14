@@ -1,0 +1,19 @@
+import java.util.*;
+public class Task1
+{
+     public static void main(String x[])
+     {
+          Scanner sc = new Scanner (System.in);
+          int number = -10;
+          int positiveNumber;
+
+          if (number < 0) 
+         {
+              positiveNumber = -number;
+         }  
+        else
+         {
+               positiveNumber = number; // If it's already positive or zero
+         }
+     }
+}
